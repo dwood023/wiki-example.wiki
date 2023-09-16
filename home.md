@@ -35,7 +35,7 @@ To represent the mapping of browser elements to a set of CSS properties and valu
 
 Let's denote:
 
-1. $ E $ = Set of browser elements = {Parent, E1, E2, ...}
+1. $E$ = Set of browser elements = {Parent, E1, E2, ...}
 2. $ P $ = Set of CSS properties and values = {(property_1, value_1), (property_2, value_2), ...}
 
 For example, $ P $ might look like {("Display", "Flex"), ("Background-color", "Red"), ...}.
