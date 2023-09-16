@@ -1,4 +1,8 @@
-$''A''$
+$`"A"`$
+
+$$
+ M(\text{Parent}) = \{("Display", ``Flex''), ("Background-color", "Red")\} 
+$$
 
 This math is *inline*: $a^2+b^2=c^2$.
 
