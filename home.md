@@ -60,4 +60,4 @@ $$
  M(\text{Parent}) = \{("Display", "Flex"), ("Background-color", "Red")\} 
 $$
 
-Similarly, for each element in $ E $, the function $ M $ defines the subset of $ P $ that applies to that element.
+Similarly, for each element in $E$, the function $ M $ defines the subset of $ P $ that applies to that element.
